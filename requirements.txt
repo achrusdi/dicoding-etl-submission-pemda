@@ -1,0 +1,10 @@
+pandas
+requests
+beautifulsoup4
+sqlalchemy
+psycopg2-binary
+pytest
+pytest-cov
+python-dotenv
+gspread 
+google-auth
